@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "913749516678",
+    "project_id": "ets-ppb",
+    "storage_bucket": "ets-ppb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913749516678:android:5963737f9f4f6d6c7a4c07",
+        "android_client_info": {
+          "package_name": "com.nicholas.ppb.cinema_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_E2p6fLstmH3MHrSOZ-TrzRloVVZsw7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
