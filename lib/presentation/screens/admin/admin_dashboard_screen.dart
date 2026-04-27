@@ -4,6 +4,7 @@ import '../../../data/services/firestore_service.dart';
 import '../../../data/models/movie_model.dart';
 import '../../../data/models/schedule_model.dart';
 import '../../../core/utils/snackbar_helper.dart';
+import '../../../core/constants/app_constants.dart';
 import 'movie_form_dialog.dart';
 import 'schedule_form_dialog.dart';
 
@@ -17,6 +18,16 @@ class AdminDashboardScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Admin Dashboard'),
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back),
+          onPressed: () {
+            if (Navigator.canPop(context)) {
+              Navigator.pop(context);
+            } else {
+              Navigator.pushReplacementNamed(context, AppConstants.routeHome);
+            }
+          },
+        ),
       ),
       body: const MovieListAdmin(),
       floatingActionButton: FloatingActionButton(

@@ -5,6 +5,7 @@ Tixnow is a comprehensive Cinema Reservation application built with Flutter, des
 ## 🚀 Features & Project Requirements
 
 This project is built based on the following assignment requirements:
+- **Demo Video**: *https://youtu.be/yFSNNa9KgYY*
 
 ### 1. CRUD with a Relational Database
 We use **SQLite (`sqflite`)** as our local relational database to manage users' personal booking history and favorite movies.
@@ -37,9 +38,6 @@ Integrated **Local Notifications** using the `flutter_local_notifications` packa
 The app utilizes native device hardware and resources:
 - **Camera & Gallery (`image_picker`)**: Users can access their device camera or gallery to take/upload a profile picture.
 - **Local Storage / Media Saving**: Utilizing `image_gallery_saver`, the app can capture the generated E-Ticket and save it directly as an image into the user's smartphone device Gallery.
-
-### 6. Submit a Demo Video & Upload to GitHub 
-- **Demo Video**: *(Link)*
 
 ---
 

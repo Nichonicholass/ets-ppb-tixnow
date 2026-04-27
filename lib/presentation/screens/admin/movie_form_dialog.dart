@@ -40,7 +40,7 @@ class _MovieFormDialogState extends State<MovieFormDialog> {
           children: [
             TextField(controller: _titleCtrl, decoration: const InputDecoration(labelText: 'Title')),
             TextField(controller: _genreCtrl, decoration: const InputDecoration(labelText: 'Genre')),
-            TextField(controller: _durationCtrl, decoration: const InputDecoration(labelText: 'Duration (e.g., 120 min)')),
+            TextField(controller: _durationCtrl, decoration: const InputDecoration(labelText: 'Duration (e.g., 120 min)'), keyboardType: TextInputType.number),
             TextField(controller: _ratingCtrl, decoration: const InputDecoration(labelText: 'Rating (0.0 - 10.0)'), keyboardType: TextInputType.number),
             TextField(controller: _synopsisCtrl, decoration: const InputDecoration(labelText: 'Synopsis'), maxLines: 3),
             TextField(controller: _posterUrlCtrl, decoration: const InputDecoration(labelText: 'Poster URL')),
